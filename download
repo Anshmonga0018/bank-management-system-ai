@@ -1,0 +1,14 @@
+# compiled program
+bank
+bank.exe
+*.exe
+*.o
+
+# generated at runtime (customer data and fake demo data)
+account.dat
+account_temp.dat
+transactions.csv
+
+# python
+__pycache__/
+*.pyc
